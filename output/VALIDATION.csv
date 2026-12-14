@@ -1,0 +1,16 @@
+﻿CHECK,ROWS_CHECKED,FAILED_ROWS
+Missing policy ID,8000,0
+Missing manager or geography,8000,0
+Requester name missing,8000,0
+Missing renewal date,8000,0
+Incorrect days to renewal,8000,0
+Incorrect overdue classification,8000,0
+Incorrect at-risk classification,8000,0
+Unexpected currency,8000,0
+Invalid base premium,8000,0
+Invalid new premium,8000,0
+Invalid or incorrect ratio,8000,0
+Incorrect lakh premium,8000,0
+Incorrect premium difference,8000,0
+Reversed request timestamps,8000,0
+Contact flag disagrees with date,8000,0

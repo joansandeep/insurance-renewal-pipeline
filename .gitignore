@@ -1,0 +1,23 @@
+# Keep source files, row-level audit records and local credentials private.
+*.xlsx
+*.docx
+*.csv
+*.pbix
+*.pbit
+/output/*
+!/output/RENEWAL_MASTER.csv
+!/output/DATA_QUALITY.csv
+!/output/SOURCE_PROFILE.csv
+!/output/VALIDATION.csv
+/powerbi/*
+!/powerbi/Insurance_Renewal_Dashboard.pbix
+.env*
+.azure/
+.venv/
+__pycache__/
+*.log
+.pbi/
+.work/
+*.abf
+*.pdf
+*.zip

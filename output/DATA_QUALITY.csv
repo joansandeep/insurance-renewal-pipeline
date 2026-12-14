@@ -1,0 +1,37 @@
+﻿TABLE,RULE,OCCURRENCES,DISTINCT_KEYS
+Reconciliation,Day count mismatch,40,40
+Reconciliation,Renewal status disagreement,2803,2803
+T1_Request_Log,Exact duplicate,49,49
+T1_Request_Log,Missing request status,10,10
+T1_Request_Log,Missing requester name,61,60
+T1_Request_Log,Repeated key with different values,1,1
+T1_Request_Log,Requester region mismatch,18,18
+T1_Request_Log,Unknown request status,20,20
+T1_Request_Log,Update after reporting day,218,218
+T1_Request_Log,Update before request,30,30
+T2_Hierarchy_Master,Exact duplicate,3,3
+T2_Hierarchy_Master,ID collision after prefix repair,1,1
+T2_Hierarchy_Master,Missing branch,5,4
+T2_Hierarchy_Master,Missing region,5,4
+T2_Hierarchy_Master,Region case,5,5
+T2_Hierarchy_Master,Repeated RM prefix,4,4
+T2_Hierarchy_Master,Repeated key with different values,1,1
+T3_Policy_Master,Exact duplicate,29,29
+T3_Policy_Master,Load after reporting date,15,15
+T3_Policy_Master,Missing base premium,150,150
+T3_Policy_Master,Missing renewal date,80,80
+T3_Policy_Master,Nonpositive base premium,19,19
+T3_Policy_Master,Repeated key with different values,1,1
+T3_Policy_Master,Status formatting,48,48
+T4_Renewal_Tracker,Currency formatting,30,30
+T4_Renewal_Tracker,Exact duplicate,37,37
+T4_Renewal_Tracker,Invalid email,50,50
+T4_Renewal_Tracker,Invalid phone format,40,40
+T4_Renewal_Tracker,Missing approval,61,60
+T4_Renewal_Tracker,Missing client name,100,100
+T4_Renewal_Tracker,Missing email,80,80
+T4_Renewal_Tracker,Missing replacement policy,30,30
+T4_Renewal_Tracker,Nonpositive new premium,25,25
+T4_Renewal_Tracker,Ratio differs from premium amounts,15,15
+T4_Renewal_Tracker,Ratio outside 0 to 5,15,15
+T4_Renewal_Tracker,Repeated key with different values,3,3

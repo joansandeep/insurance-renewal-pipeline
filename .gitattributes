@@ -1,0 +1,4 @@
+* text=auto
+*.csv -text
+*.pbix binary
+*.png binary
